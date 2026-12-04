@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+   body{
+     background-color: #F3EFE8;
+     p,span{
+      font-family: 'Poppins', sans-serif;  
+     }
+     p{
+              color: #6B5141;
+     }
+   } 
+    
+
+
+.kool{
+
+        .hed{
+            width: 100%;
+      height: 100vh;
+         overflow: hidden;
+         z-index: 1;
+            img{
+                width:100%;
+ display: block;
+          height: 100%;
+          object-fit: cover;
+               object-position: center top;
+            }
+        }
+        .text-hed{
+            position: fixed;
+            top: 1%;
+            left: 0%;
+            width: 100%;
+z-index: 1000;
+display: flex;
+justify-content: space-between;
+align-items: center;
+.navar{
+    display: flex;
+    gap: 30px;
+ 
+}
+span{
+    color: aliceblue;
+    font-size: 20px;
+    margin-right: 5px;
+    transition: .6s ease;
+}
+h1{
+    color: white;
+    margin-left: 5px;
+}
+        }
+
+        .hed-h1{
+            position: absolute;
+            z-index: 2;
+            top: 85%;
+            left: 1%;
+            h1{
+                color: white;
+                font-size: 40px;
+            }
+
+        }
+        }
+
+.kool .text-hed span:hover{
+    text-decoration:underline;
+    color: #C9C9C9;
+}
+        .contaner{
+       
+     
+           position: relative;
+        z-index: 3;
+            height: 286vh;
+
+            .inner {
+
+ position: sticky;
+    top: 0;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+  z-index: 3;
+
+            .text{
+height: 100vh;
+width:50%;
+
+
+flex: 0 0 50%;
+.span{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+span{
+    color: #5A2E1B;
+}
+.h1{
+  color: #3B2418;
+  margin: 150px auto;
+  h1{
+    text-align: center;
+    font-size: 40px;
+  }
+}
+
+            }
+            .img{
+                
+width:50%;
+display: flex;
+    flex: 0 0 50%;
+height: 100vh;
+justify-content: space-around;
+transition: .5 ease;
+.img-box{
+    width: 100%;
+    
+    height: 100%; 
+    img{
+      width: 100%;
+  height: 100%;
+  object-fit: cover;   
+    }
+}
+.text-p{
+    position: absolute;
+ left: 110%;
+ top: 40%;
+  width: 40%; 
+  p{
+   font-size: 18px;
+    color: rgb(43, 42, 42);
+   text-align: justify;
+  }
+}
+            }
+            }
+        }
+       
+        .contaner2{
+            height: 130vh;
+            background-color: #3B2418;
+            position: relative;
+            z-index:7;
+       will-change: transform;
+
+     margin-top: -20vh;
+            .par{
+                display: flex;
+                justify-content: space-around;
+                width: 100%;
+                align-items: center;
+              p{
+                margin-top: 30px;
+                font-size: 19px;
+                color: aliceblue;
+              }
+              .cont2-img{
+                width: 22%;
+           
+                img{
+                    width: 100%;
+                   margin-top: 10px;
+                   border-radius: 10px;
+                    object-fit: contain;
+                }
+              }
+             
+            }
+             .khat{
+                height: 2px;
+               background-color: white;
+                width: 100%;
+          margin-top: 20px;
+              }
+              span{
+                color: aliceblue;
+                 font-size: 20px;
+              }
+.bcg{
+  position: relative;
+  font-size: 140px;
+  left: 12%;
+  top: 8%;
+  color: white;
+    width: fit-content;
+}
+
+        }
+      
+       .h3 {
+ background-color: #F3EFE8;
+    height: 60vh;
+    h3{
+        font-size: 25px;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+}
+
+.contaner3{
+   height: 130vh;
+   position: relative;
+    .item{
+        position: relative; 
+        z-index: 1;
+        .text-item{
+display: flex;
+justify-content: space-between;
+width: 100%;
+height: 65px;
+
+        }
+        .num{
+        display: flex;
+        gap: 25px;
+        span{
+         color: #C9C9C9; 
+         font-size: 18px;  
+        }
+        }
+        .num2{
+            margin-right: 10px;
+           
+         color: #C9C9C9; 
+         font-size: 18px;  
+        
+        }
+    }
+    .img-s{
+        width:40%;
+        height: 140vh;
+        position: absolute;
+        left: 30%;
+       z-index: 2;
+      top: -30%;
+               opacity: 0;  
+             
+pointer-events: none;
+   visibility: hidden;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+     
+        }
+    }
+}
+
+.img-s.bla{
+   opacity: 1;
+  visibility: visible;
+}
+
+.contaner4{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+    height: 130vh;
+    .last-img{
+     width: 65%;
+     height:120vh;
+     margin-left: 10px;
+        img{
+         width: 100%;
+ height: 100%;
+ border-radius: 5px;
+ 
+        }
+    }
+    .last-text{
+             width: 35%;
+        p{
+          margin-top: 10px;
+          font-size: 18px;
+        }
+        span{
+         color: #5A2E1B;
+            font-size: 18px;
+        }
+      
+    }
+}
+.contaner5{
+    width: 100%;
+    height: 140vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px auto;
+    .one{
+        width:45%;
+        display: flex;
+        margin-left: 10px;
+        img{
+            width: 100%;
+            object-fit: contain;
+            border-radius: 5px;
+        }
+        p{
+            font-size: 18px;
+            margin-top: 20px;
+            margin-left: 10px;
+        }
+        span{
+            font-size: 18px;
+                margin-left: 10px;
+        }
+    }
+    .tow{
+        width: 50%;
+margin-right: 10px;
+        img{
+            width: 100%;
+            object-fit: contain;
+height: 100%;
+border-radius: 5px;
+
+        }
+    }
+}
+.footer{
+    width: 100%;
+    background-color: #F3F0E7;
+height:80vh;
+height: auto;
+padding-top: 30px;
+box-sizing: border-box;
+    .fot{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-left: 10px;
+.fot-1{
+    display: flex;
+    width: 20%;
+    align-items: center;
+    gap: 20px;
+    h2{
+         color: #3B2418;
+            white-space: nowrap;
+    }
+    img{
+        width: 100%;
+        object-fit: contain;
+        border-radius: 50%;
+    }
+    i{
+        border: 1px solid #3B2418 ;
+        border-radius: 50%;
+        padding: 5px;
+        margin-top: 10px;
+        font-size: 19px;
+        transition: .5s ease;
+       
+    }
+}
+.fot-3{
+    display: flex;
+    flex-direction: column;
+
+}
+.fot-4{
+    display:flex;
+    flex-direction: column;
+    margin-right: 10px;
+    h2{
+         color: #3B2418;
+        
+    }
+    span{
+        margin: 5px;
+    }
+}
+.fot-3{
+    span{
+        margin: 5px;
+        margin-top: 15px;
+        transition: .6s ease;
+    }
+}
+.fot-2{
+    h1{
+        margin: 10px;
+        color: #3B2418;
+    }
+    p{
+        margin-top: 10px;
+        font-size: 18px;
+    }
+}
+
+    }
+   .eskan{
+    display: flex;
+    margin: 10px auto 0;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    
+.fot-last{
+h1{
+    font-size: 300px;
+    color: #3B2418;
+    margin-left: 20px;
+}
+
+}
+span{
+    font-size: 18px;
+    margin-right: 20px;
+    
+}
+
+
+}
+}
+.footer .fot i:hover{
+    background-color: #3B2418;
+    color: white;
+    transform: translate(-3px);
+
+}
+.footer .fot-3 span:hover{
+    text-decoration: underline;
+    
+}
+
+    </style>
+</head>
+<body>
+    <div class="kool">
+    <div class="hed">
+        <img src="./para-scroll/6aa29749f382ff2f808108a3_Full Res_19.webp" alt="">
+    </div>
+    <div class="text-hed">
+        <div class="hed_h1">
+            <h1>BCG</h1>
+        </div>
+         <div class="navar">
+            <span>Studio</span>
+            <span>Procees</span>
+            <span>Projects</span>
+         </div>
+
+         <div class="js-s">
+            <span>Project Enquiry</span>
+         </div>
+    </div>
+
+
+<div class="hed-h1">
+    <h1>Designing beautiful homes that <br>work as well as they look.</h1>
+</div>
+    </div>
+
+
+    <div class="contaner">
+        <div class="inner">
+        <div class="text">
+<div class="span">
+    <span>Our Studio</span>
+    <span>BCG</span>
+</div>
+<div class="h1">
+    <h1>Every considered home <br> begins with a considered <br> approach to design.</h1>
+</div>
+
+        </div>
+        <div class="img">
+<div class="img-box">
+<img src="./para-scroll/image.png" alt="">
+</div>
+<div class="text-p">
+<p>
+
+    
+The difference between an exceptional design 
+and an exceptional home is everything that  
+happens between concept and completion. 
+BCG exists to close that gap, guiding every 
+stage personally so the home that is 
+envisioned is the home that gets built. 
+
+</p>
+</div>
+
+</div>
+        </div>
+    </div>
+
+<div class="contaner2">
+    <div class="par">
+    
+<div class="cont2-img">
+   <img src="./para-scroll/6aa39948597896e9ddbc31eb_Bajo el Sol-29 (4) (1).webp" alt="">
+   </div>
+<div>
+    <p>BCG is aboutique building design studio based on <br>the Gold Coast specialising in beautifully designed <br>custom homes and major renovations across <br>South East Queensland and Northern NSW.</p>
+    <p>Led personally by Bianca Gemmill every design <br>starts with how your family actually lives Form the <br> studio to the site that thinking shapes homes that <br>make daily routines effortiess adapt as your family <br>evoles and hoid lasting value.</p>
+        <div class="khat"></div>
+        <span>Leam More</span>
+</div>
+
+
+
+    </div>
+
+    <div class="bcg">
+        <h1>BCG</h1>
+    </div>
+</div>
+
+
+<div class="h3">
+<h3 style="color:#5A2E1B;">Featured Works</h3>
+</div>
+
+<div class="contaner3">
+
+    <div class="item">
+        <div id="lin" style="width: 100%; height: 1px; background-color: black; border: 1px solid #C9C9C9;"></div>
+   <div class="text-item">
+    <div class="num">
+        <span>01</span>
+        <span>Keppel</span>
+        </div>
+        <span class="num2">Renovation</span>
+    </div>
+<div id="lin" style="width: 100%; height: 1px; background-color: black; border: 1px solid #C9C9C9; "></div>
+    <div class="text-item">
+        <div class="num">
+        <span>02</span>
+        <span>The Breeze House</span>
+        </div>
+        <span  class="num2">New Build</span>
+
+    </div>
+<div id="lin" style="width: 100%; height: 1px; background-color: black; border: 1px solid #C9C9C9;"></div>
+ <div class="text-item">
+    <div class="num">
+        <span>03</span>
+        <span>The Kembali</span>
+        </div>
+        <span  class="num2">New Build</span>
+    </div>
+<div id="lin" style="width: 100%; height: 1px; background-color: black; border: 1px solid #C9C9C9;"></div>
+<div class="text-item">
+    <div class="num">
+        <span>04</span>
+        <span>Bajo El Sol</span>
+        </div>
+        <span  class="num2">New Build</span>
+    </div>
+
+<div id="lin" style="width: 100%; height: 1px; background-color: black; border: 1px solid #C9C9C9;"></div>
+<div class="text-item">
+    <div class="num">
+        <span>05</span>
+        <span>Aruma</span>
+        </div>
+        <span  class="num2">New Build</span>
+    </div>
+<div id="lin" style="width: 100%; height: 1px; background-color:#C9C9C9; border: 1px solid #C9C9C9;" ></div>
+<div class="text-item">
+
+    <div class="num">
+        <span>06</span>
+        <span>Nalu</span>
+        </div>
+        <span  class="num2">New Build</span>
+    </div>
+ </div>
+
+
+
+
+
+     <div class="img-s bla">
+<img src="./para-scroll/6aa3e42e75f10d4e879e9eff_6aa3e36bf81d1cadc8cae5e1_keppel.avif" alt="">
+
+    </div>
+
+  <div class="img-s">
+<img src="./para-scroll/6aa3e42f75f10d4e879e9f20_6aa3e36d86e6fab3d0faae44_the-breeze-house.avif" alt="">
+
+    </div>
+
+  <div class="img-s">
+<img src="./para-scroll/6aa3e343f83703f6e710958f_6aa3e31286e6fab3d0fa7863_the-kembali.avif" alt="">
+
+    </div>
+
+
+    <div class="img-s">
+<img src="./para-scroll/6aa3e42f75f10d4e879e9f1d_6aa3e36d86789def5ecdadab_bajo-el-sol.avif" alt="">
+
+    </div>
+
+
+     <div class="img-s">
+<img src="./para-scroll/6aa3e43075f10d4e879e9f3c_6aa3e36ee599b5bd466647a2_aruma.avif" alt="">
+
+    </div>
+
+     <div class="img-s">
+<img src="./para-scroll/6aa3e43075f10d4e879e9f42_6aa3e36ef765eccc063f42a1_nalu.avif" alt="">
+
+    </div>
+
+</div>
+ <h1 style="color: #3B2418; font-size: 40px; margin-bottom: 10px; margin-left: 10px;">Thoughtful home design requires everyone working
+ <br>from the same page.</h1>
+<div class="contaner4">
+   
+    <div class="last-img">
+        
+      <img src="./para-scroll/6abb259a2435fbe56a3850b3_6aa7e83d29d39852fae4a670_6a856786aa995f5747757e3e_4Aruma-18.webp" alt="">
+    </div>
+
+    <div class="last-text">
+        <span>Our Approach</span>
+        <p>Designing an enduring home is only half the job. The other half is
+making sure everyone is working toward the same outcome. We
+work closely with builders, consultants and trade partners to
+ensure every decision on site supports the design and delivers an
+outstanding home that's built for your lifestyle.</p>
+<div style="height: 1.5px; width: 100%; background-color: #3B2418; margin-top: 20px;"></div>
+<span style="margin-top: 20px;">Learn More</span>
+    </div>
+</div>
+
+<div class="contaner5">
+    <div class="one">
+        <div>
+            <img src="./para-scroll/6ab1485e11c42f2a1c662125_12Mallawa-8.webp" alt="">
+            <div style="height: 1px; width: 100%; background-color: #3B2418; margin-top: 20px;"></div>
+            <span>View Project</span>
+        </div>
+        <div>
+            <span>Client Words</span>
+            <p>We’ve had a great experience with BCG designs.
+We approached Bianca because we were
+wanting to knock down and rebuild our family
+home. Bianca has been extremely professional
+throughout the process; her empathy and
+problem-solving skills are outstanding. We love
+the fact that she is proactive in helping us to build
+relationships with other professionals involved in
+our building journey. We would recommend BCG
+designs to anyone wanting to renovate or rebuild
+their homes.</p>
+
+        </div>
+    </div>
+    <div class="tow">
+        <img src="./para-scroll/6ab14bb353a87bb4735e8f4e_mallawa-house-exterior-hero.webp" alt="">
+    </div>
+</div>
+<div style="width: 100%; background-color: #3B2418; height: 1px;"></div>
+<div class="footer">
+    <div class="fot">
+    <div class="fot-1">
+        <div class="pik">
+            <img src="./para-scroll/ChatGPT Image Dec 4, 2026, 07_12_35 PM.png" alt="">
+        </div>
+        <div class="fot-text">
+            <h2>Amirali Eskan</h2>
+            <span>Frontend Developer</span>
+            <div style="height: 1.5px; width: 100%; background-color: #3B2418; margin-top: 15px;"></div>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-telegram"></i>
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-github"></i>
+        </div>
+    </div>
+    <div style="height: 200px; background-color: #3B2418; width: 1.5px; border-top: 200px;"></div>
+    <div class="fot-2">
+<h1>Let’s create <br> something extraordinary.</h1>
+<p>Turning ideas into modern web experiences <br> with clean code and creative design</p>
+    </div>
+<div style="height: 200px; background-color: #3B2418; width: 1.5px; border-top: 200px;"></div>
+    <div class="fot-3">
+<span>Projects</span>
+<span>About Me</span>
+<span>Skills</span>
+<span>Blog</span>
+<span>Contact</span>
+    </div>
+<div style="height: 200px; background-color: #3B2418; width: 1.5px; border-top: 200px;"></div>
+    <div class="fot-4">
+<h2>Get In Touch</h2>
+<span><i class="fa-regular fa-envelope"></i>eskandari.amirali1384@gmail.com</span>
+<span> <i class="fa-solid fa-location-dot"></i>Tehran,Iran</span>
+    </div>
+
+</div>
+
+<div class="eskan">
+<div class="fot-last">
+ 
+    <h1>AE</h1>
+      
+</div>
+
+<div style="align-self: self-end; margin-bottom: 20px;">
+    
+    <span>2025 Amirali Eskandari.All rights reserved.</span>
+     <div style="height: 1.5px; background-color: #3B2418; width: 1.5px; width: 95%;;"></div>
+</div>
+
+
+</div>
+
+
+</div>
+
+</body>
+
+<script >
+    const img=document.querySelector('.img')
+const lin=document.querySelector('.inner')
+ let a=img.getBoundingClientRect().top+window.scrollY;
+ const cont=document.querySelector('.contaner2')
+const imgs=document.querySelectorAll('.img-s')
+const item=document.querySelectorAll('.text-item')
+const last=document.querySelector('.last-text')
+const hed_h1=document.querySelector('.hed_h1 h1')
+const span_hed=document.querySelectorAll('.navar span')
+const js_s=document.querySelector('.js-s span')
+addEventListener('scroll',()=>{
+    let x=scrollY
+    if(x>=620){
+    let move=(x-620)*.6;
+move = Math.min(move, 785);
+    img.style.transform=`translateX(-${move}px)`
+hed_h1.style.color='#3B2418'
+js_s.style.color='#5A2E1B'
+span_hed.forEach((val)=>val.style.color='#5A2E1B')
+    }else{
+  img.style.transform=`translateX(0px)`;
+hed_h1.style.color='white'
+js_s.style.color='aliceblue'
+span_hed.forEach((val)=>val.style.color='aliceblue')
+    }
+
+
+if(x>=1780&&x<2550){
+   
+lin.style.position= 'fixed';
+lin.style.top = '0';
+lin.style.left = '0';
+lin.style.width = '100%';
+
+let move2=Math.min(x-1780,770);
+cont.style.transform=`translateY(${100 - move2 * (100 / 770)}vh)`;
+
+ }else if(x>=2550){
+    lin.style.position = 'static';
+        lin.style.top = '';
+        lin.style.left = '';
+        lin.style.width = '';
+span_hed.forEach((val)=>val.style.color='aliceblue')
+hed_h1.style.color='white'
+js_s.style.color='aliceblue'
+        cont.style.transform = 'translateY(0vh)';
+         if(x>=3400){
+span_hed.forEach((val)=>val.style.color='#5A2E1B')
+
+hed_h1.style.color='#3B2418'
+js_s.style.color='#5A2E1B'
+        }
+ }else {
+
+    
+        lin.style.position = 'sticky';
+        lin.style.top = '0';
+        lin.style.left = '';
+        lin.style.width = '';
+
+        cont.style.transform = 'translateY(100vh)';
+    }
+  
+if(x>=4450){
+    
+    let move3=(x-4450)*.8
+   move3=Math.min(move3,600)
+    last.style.transform=`translateY(${move3}px)`
+}else{
+     last.style.transform=`translateX(0px)`; 
+}
+  
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+item.forEach((val, i)=>{
+    
+    val.addEventListener('mouseenter',()=>{
+imgs.forEach(img => img.classList.remove('bla'));
+imgs[i].classList.add('bla');
+        val.querySelector('.num2').style.color='black'
+       
+           val.previousElementSibling.style.borderColor = 'black';
+        
+val.querySelectorAll('.num span').forEach(span=>{
+     span.style.color = 'black';
+})
+    });
+    val.addEventListener('mouseleave',()=>{
+            
+              val.querySelector('.num2').style.color='#C9C9C9'
+         val.querySelectorAll('.num span').forEach(span=>{
+     span.style.color = '#C9C9C9';
+   
+})
+  val.previousElementSibling.style.borderColor = '#C9C9C9';
+   val.nextElementSibling.style.borderColor = '#C9C9C9';
+    })
+
+
+
+})
+
+
+
+
+
+
+
+</script>
+</html>
