@@ -756,7 +756,7 @@ addEventListener('scroll',()=>{
     let x=scrollY
     if(x>=620){
     let move=(x-620)*.6;
-move = Math.min(move, 785);
+move = Math.min(move, 750);
     img.style.transform=`translateX(-${move}px)`
 hed_h1.style.color='#3B2418'
 js_s.style.color='#5A2E1B'
@@ -788,7 +788,7 @@ span_hed.forEach((val)=>val.style.color='aliceblue')
 hed_h1.style.color='white'
 js_s.style.color='aliceblue'
         cont.style.transform = 'translateY(0vh)';
-         if(x>=3400){
+         if(x>=3300){
 span_hed.forEach((val)=>val.style.color='#5A2E1B')
 
 hed_h1.style.color='#3B2418'
@@ -808,7 +808,7 @@ js_s.style.color='#5A2E1B'
 if(x>=4450){
     
     let move3=(x-4450)*.8
-   move3=Math.min(move3,600)
+   move3=Math.min(move3,520)
     last.style.transform=`translateY(${move3}px)`
 }else{
      last.style.transform=`translateX(0px)`; 
