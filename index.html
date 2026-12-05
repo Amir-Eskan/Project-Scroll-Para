@@ -61,7 +61,7 @@ align-items: center;
 span{
     color: aliceblue;
     font-size: 20px;
-    margin-right: 5px;
+   
     transition: .6s ease;
 }
 h1{
@@ -756,7 +756,7 @@ addEventListener('scroll',()=>{
     let x=scrollY
     if(x>=620){
     let move=(x-620)*.6;
-move = Math.min(move, 740);
+move = Math.min(move, 730);
     img.style.transform=`translateX(-${move}px)`
 hed_h1.style.color='#3B2418'
 js_s.style.color='#5A2E1B'
@@ -769,17 +769,17 @@ span_hed.forEach((val)=>val.style.color='aliceblue')
     }
 
 
-if(x>=1780&&x<2550){
+if(x>=1780&&x<2500){
    
 lin.style.position= 'fixed';
 lin.style.top = '0';
 lin.style.left = '0';
 lin.style.width = '100%';
 
-let move2=Math.min(x-1780,770);
-cont.style.transform=`translateY(${100 - move2 * (100 / 770)}vh)`;
+let move2=Math.min(x-1780,720);
+cont.style.transform=`translateY(${100 - move2 * (100 / 720)}vh)`;
 
- }else if(x>=2550){
+ }else if(x>=2500){
     lin.style.position = 'static';
         lin.style.top = '';
         lin.style.left = '';
@@ -808,7 +808,7 @@ js_s.style.color='#5A2E1B'
 if(x>=4450){
     
     let move3=(x-4450)*.8
-   move3=Math.min(move3,540)
+   move3=Math.min(move3,550)
     last.style.transform=`translateY(${move3}px)`
 }else{
      last.style.transform=`translateX(0px)`; 
